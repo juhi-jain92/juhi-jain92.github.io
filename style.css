@@ -63,5 +63,7 @@ h2{margin:58px 0 20px}
 .ic{width:44px;height:33px;margin-bottom:4px}
 .links a{padding:10px 20px}.all{padding:11px 22px;margin-top:20px}
 .stat{gap:12px}.skills{gap:24px 40px}
+.stat.sun b{font-size:34px}.stat.sun p{font-size:16px;line-height:1.35}.stat.sun{gap:8px}
+@media(min-width:1200px){.s4.now{grid-column:span 5}.stat.sun{grid-column:span 1;padding:24px 22px}}
 @media(max-width:900px){.hero2{grid-template-columns:1fr;gap:30px}.nums{padding:26px 0 0}}
 @media(max-width:600px){body{font-size:16.5px}.tile,.hero2,.deep{padding:26px 24px}.intro p{font-size:17px}h2{margin-top:44px}}
